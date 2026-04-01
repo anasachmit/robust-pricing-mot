@@ -319,9 +319,9 @@ def plot_results(u_net, h_net, history, sample_mu1, sample_mu2, cost_fn,
 # =============================================================================
 
 if __name__ == '__main__':
-    cost_fn = cost_quad            
+    # cost_fn = cost_quad            
     # cost_fn= cost_asian
-    # cost_fn = cost_max
+    cost_fn = cost_max
     # cost_fn = cost_barrier_option
     # cost_fn = cost  
     # cost_fn = cost_abs
