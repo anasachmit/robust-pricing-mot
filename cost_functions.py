@@ -12,8 +12,10 @@ def cost_quad(s1, s2):
  
     return (s1 + s2)**3
 
-def cost_max(s1, s2):
-    return np.maximum(s1, s2)
+def cost_max(s1, s2, K=1.5):
+    S1=np.array(s1); S2=np.array(s2)
+    result = np.maximum(np.maximum(S1, S2)-K, 0)
+    return result.tolist()
 
 def cost_barrier_option(s1, s2, K=1.5, B=3.0):
     S1=np.array(s1); S2=np.array(s2)
