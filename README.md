@@ -24,7 +24,7 @@ Penkner (2013) [1], this equals the semi-dual problem
 $$
 \inf_{u, h} \mathbb{E}^{\mu_2}[u(S_2)] + \mathbb{E}^{\mu_1}[\varphi(S_1)],
 \qquad
-\varphi(s_1) = \sup_{s_2} \left\{ c(s_1, s_2) - u(s_2) - h(s_1)\,(s_2 - s_1) \right\},
+\varphi(s_1) = \sup_{s_2} c(s_1, s_2) - u(s_2) - h(s_1)\,(s_2 - s_1),
 $$
 
 a **convex minimisation** in $(u, h)$. The potentials $u$ and $h$ are
