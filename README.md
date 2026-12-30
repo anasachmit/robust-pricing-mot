@@ -22,7 +22,7 @@ $\mu_1$ and $\mu_2$. By the MOT duality of Beiglböck, Henry-Labordère &
 Penkner (2013) [1], this equals the semi-dual problem
 
 $$
-\inf_{u, h} \left\{ \mathbb{E}^{\mu_2}[u(S_2)] + \mathbb{E}^{\mu_1}[\varphi(S_1)] \right\},
+\inf_{u, h} \mathbb{E}^{\mu_2}[u(S_2)] + \mathbb{E}^{\mu_1}[\varphi(S_1)],
 \qquad
 \varphi(s_1) = \sup_{s_2} \left\{ c(s_1, s_2) - u(s_2) - h(s_1)\,(s_2 - s_1) \right\},
 $$
